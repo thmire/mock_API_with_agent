@@ -20,8 +20,8 @@ A mock ticketing API, an LLM-powered agent that operates it, a GitHub Actions PR
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/thmire/GN_case_2026.git
-cd GN_case_2026
+git clone https://github.com/thmire/mock_API_with_agent.git
+cd mock_API_with_agent
 
 # 2. Create a virtual environment (optional but recommended)
 python3 -m venv .venv
