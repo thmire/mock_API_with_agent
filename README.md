@@ -90,7 +90,7 @@ A CLI agent that operates the ticketing API.
 
 ### Run
 
-With the API running, navigate to the GN\_case\_2026 folder in a seperate terminal and activate the venv, followed by the agent:
+With the API running, navigate to the mock\_API\_with\_agent folder in a separate terminal and activate the venv, followed by the agent:
 
 ```bash
 source .venv/bin/activate
