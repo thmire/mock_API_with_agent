@@ -1,5 +1,5 @@
-# GN_case_2026
-End-to-End Fault-Tolerant GenAI Agent System
+# End-to-End Fault-Tolerant GenAI Agent System
+
 
 A mock ticketing API, an LLM-powered agent that operates it, a GitHub Actions PR review bot, and Terraform infrastructure for Azure.
 
